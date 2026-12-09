@@ -35,7 +35,7 @@ export const personalInfo = {
   },
 
   // Path to your resume PDF in the public directory
-  resumeFile: "/Aviraj2026.pdf"
+  resumeFile: "/Aviraj_Resume.pdf"
 };
 
 export const aboutMe = {
